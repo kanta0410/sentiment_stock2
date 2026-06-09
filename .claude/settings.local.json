@@ -28,7 +28,22 @@
       "Bash(netstat -ano)",
       "Bash(cmd /c \"taskkill /PID 18516 /F\" 2>&1)",
       "Bash(cmd /c \"taskkill /PID 18516 /F 2>&1\")",
-      "Bash(pip show:*)"
+      "Bash(pip show:*)",
+      "Bash(npx tsc:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(git checkout:*)",
+      "Bash(git merge:*)",
+      "Bash(git pull:*)",
+      "Bash(git stash:*)",
+      "Bash(ls /c/Users/kanta/workspace/projects/hakkason/setiment_stock2/frontend/.env*)",
+      "Bash(npx:*)",
+      "Bash(cmd.exe /c \"taskkill /PID 14748 /F\")",
+      "Bash(cmd.exe /c \"taskkill /pid 14748 /F 2>&1\")",
+      "Bash(cmd.exe /c \"netstat -ano | findstr :3000\")",
+      "Bash(powershell.exe -Command \"Stop-Process -Id 14748 -Force; Write-Host 'killed'\")",
+      "Bash(grep -E \"\\\\.\\(py|txt|md\\)$\")"
     ]
   }
 }
